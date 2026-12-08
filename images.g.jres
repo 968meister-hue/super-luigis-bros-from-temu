@@ -1,0 +1,47 @@
+{
+    "image1": {
+        "data": "hwQQABAAAAAAAAAAAAAAAHd3BwAAAAAAd3cHAAAAAAB3dwcAAAAAAHd3BwAAAAAAd3cHAAAAAAB3dwcAAAAAAHd3BwAAAAAAd3cHAAAAAFB3dwcAAAAAVRERERERERFVAAAAAAAAAFUAAAAAAAAAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Flag pole"
+    },
+    "image8": {
+        "data": "hwQQAAsAAAAAAOAOAAAAAADg7g4ADwAAAO7uDvAPAADg/v/e/Q8AAO7+Ed79DwAA7u7u3g0AAADu7u7eDQAAAO7u7t4NAAAA7u7u3g0AAADu/hHe/Q8AAOD+/979DwAAAO7uDvAPAAAA4O4OAA8AAAAA4A4AAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Gumba"
+    },
+    "image7": {
+        "data": "hwQKAAkAAAAAAAAAAAAAAABVVQUAAAAAUEREVAAAAABFVVVFBQAAAEVFREUFAAAARUVERQUAAABFVVVFBQAAAFBERFQAAAAAAFVVBQAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Coin"
+    },
+    "image6": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAg3Q3gAODuACLdDe4g3u0gItKI7iLu3i0iiIjuIt7ejYiFiAAi3d0tgogIACLd3S2CiAgAIu7tjYiFiAAg3e4tIoiI7iDQ7S0i0ojuINDtACLdDe4AAA0AIN0N4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Mario from temu"
+    },
+    "image5": {
+        "data": "hwQQABAAAAD//wAAAAAAAHf3////////V/V3d3d3d3dX9VVVVVVVVXf3VVVVVVVVd/d3d3d3d3d393d3d3d3d3f3d3d3d3d3d/d3d3d3d3d393d3d3d3d3f3d3d3d3d3d/dmZmZmZmZn9mZmZmZmZmf2d3d3d3d3d/f//////////wAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Pipe"
+    },
+    "image4": {
+        "data": "hwQQABAAAABfVVVVVVVV9UVERERERERURU9ERERET1RFREREREREVEVERERERERURVRFRERERFRFVUVEREREVEVFRFVURURURUVUVVRFRFRFVVVEREREVEVURURERERURURERERERFRFREREREREVEVPRERERE9URURERERERFRfVVVVVVVV9Q==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Lucky block"
+    },
+    "image3": {
+        "data": "hwQQABAAAAAi8kL0IvJC9EL0QvRC9EL0QvQi8kL0IvJC9P//QvT//0L0IvJC9CLyQvRC9EL0QvQi8kL0IvJC9P//QvT//0L0IvJC9CLyQvRC9EL0QvRC9EL0IvJC9CLyQvT//0L0//9C9CLyQvQi8kL0QvRC9EL0IvJC9CLyQvT//0L0//9C9A==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Brick"
+    },
+    "image2": {
+        "data": "hwQQABAAAADu7u3u7e7t3t7t7d3t3e3d3u3d3e3d3d3e7e3d7d3t3e3e7e7d7u3e7u7t7u3u7d7e7e3d7d3t3d7t3d3t3d3d3u3t3e3d7d3e7e3u7d3t3u7u3e7t7t3e7d7t3d3u7d3e7e3d7d3t3d7t7d3t3e3d3u3t7u3d7d7u7t3u7e7d3g==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Floor tile"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
